@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="ja">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>小倉珈琲園栽培記録</title>
+    <link rel="stylesheet" href="./CSS/reset.css">
+    <link rel="stylesheet" href="./CSS/style.css">
+</head>
+
+<body>
+
+    <header>小倉珈琲園栽培記録</header>
+
+    <section id="calendar_area">
+        <h2>カレンダー</h2>
+        <div id="calendar"></div>
+    </section>
+
+    <form>
+        <div class="form_row">
+            <label for="date">日付</label>
+            <input type="date" id="date">
+        </div>
+
+        <div class="form_row">
+            <label for="weekday">曜日</label>
+            <input type="text" name="" id="weekday">
+        </div>
+
+        <div class="form_row">
+            <label for="weather">天気</label>
+            <input type="text" name="" id="weather">
+        </div>
+
+        <div class="form_row">
+            <label for="temp_min">最低気温</label>
+            <input type="number" name="" id="temp_min">
+        </div>
+
+        <div class="form_row">
+            <label for="temp_max">最高気温</label>
+            <input type="number" name="" id="temp_max">
+        </div>
+
+        <div class="form_row">
+            <label for="temp_sum">積算温度</label>
+            <input type="number" name="" id="temp_sum">
+        </div>
+
+        <div class="form_row">
+            <label for="task_name">作業名</label>
+            <input list="task_list" id="task_name">
+            <datalist id="task_list">
+                <option value="潅水"></option>
+                <option value="薬散"></option>
+                <option value="追肥"></option>
+            </datalist>
+        </div>
+
+        <div class="form_row">
+            <label for="detail">詳細</label>
+            <textarea name="" id="detail"></textarea>
+        </div>
+
+        <button id="save_button" type="button">保存</button>
+    </form>
+
+    <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.6.0/jquery.min.js"></script>
+    <script src="app.js"></script>
+</body>
+
+</html>
